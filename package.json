@@ -9,9 +9,16 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "generate-types": "wrangler types"
   },
   "dependencies": {
-    "astro": "^6.2.2"
+    "@astrojs/cloudflare": "https://pkg.pr.new/@astrojs/cloudflare@15723",
+    "@astrojs/prism": "https://pkg.pr.new/@astrojs/prism@15723",
+    "astro": "https://pkg.pr.new/astro@15723",
+    "wrangler": "^4.87.0"
+  },
+  "overrides": {
+    "vite": "^7"
   }
 }

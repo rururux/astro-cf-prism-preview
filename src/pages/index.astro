@@ -1,5 +1,5 @@
 ---
-
+import { Prism } from '@astrojs/prism';
 ---
 
 <html lang="en">
@@ -10,8 +10,11 @@
 		<meta name="viewport" content="width=device-width" />
 		<meta name="generator" content={Astro.generator} />
 		<title>Astro</title>
+		<link href="/prism-nord.css" rel="stylesheet" />
 	</head>
 	<body>
-		<h1>Astro</h1>
+		<h1>Astro & Cloudflare Workers & Prism</h1>
+		<Prism lang="css" code={`body { color: red; }`} />
+		<Prism lang="js" code={`const foo = 'bar';`} />
 	</body>
 </html>
